@@ -1,4 +1,4 @@
-assessment# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
 /node_modules
@@ -25,5 +25,12 @@ yarn-error.log*
 # Environment variables
 .env
 
-# Package lock file
-package-lock.json/
+# Package lock file (optional - can be included for consistency)
+package-lock.json
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
